@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Registration Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h2>Registration Form</h2>
+    <form id="registrationForm">
+      
+      <label for="fullname">Full Name</label>
+      <input type="text" id="fullname" name="fullname" required>
+
+      <label for="age">Age</label>
+      <input type="number" id="age" name="age" min="1" required>
+
+      <label>Gender</label>
+      <div class="gender">
+        <label><input type="radio" name="gender" value="Male" required> Male</label>
+        <label><input type="radio" name="gender" value="Female" required> Female</label>
+      </div>
+
+      <label for="phone">Phone Number</label>
+      <div class="phone-group">
+        <span class="prefix">+255</span>
+        <input type="text" id="phone" name="phone" maxlength="9" required>
+      </div>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="password">Password</label>
+      <input type="password" id="password" name="password" required>
+
+      <label for="selection">Select Course</label>
+      <select id="selection" name="selection" required>
+        <option value="">--Select Course--</option>
+        <option value="ICT">ICT</option>
+        <option value="Business">Business</option>
+        <option value="Engineering">Engineering</option>
+      </select>
+
+      <button type="submit">Register</button>
+    </form>
+
+    <p id="message"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
